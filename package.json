@@ -1,6 +1,6 @@
 {
-	"name": "aicommits",
-	"version": "0.0.0-semantic-release",
+	"name": "@quick-start-soft/aicommits",
+	"version": "0.0.2",
 	"description": "Writes your git commit messages for you with AI",
 	"keywords": [
 		"ai",
@@ -20,10 +20,10 @@
 	},
 	"scripts": {
 		"build": "pkgroll --minify",
+		"prepack": "npm run build && clean-pkg-json",
 		"lint": "",
 		"type-check": "tsc",
-		"test": "tsx tests",
-		"prepack": "pnpm build && clean-pkg-json"
+		"test": "tsx tests"
 	},
 	"dependencies": {
 		"@dqbd/tiktoken": "^1.0.2"
